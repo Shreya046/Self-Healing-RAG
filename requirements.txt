@@ -1,0 +1,8 @@
+langchain
+langchain-core
+langgraph
+langchain-openai
+chromadb
+sentence-transformers
+pypdf
+jupyter
